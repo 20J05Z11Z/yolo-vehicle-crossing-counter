@@ -18,7 +18,7 @@ GitHub: <https://github.com/20J05Z11Z/yolo-vehicle-crossing-counter>
 
 ## 效果预览
 
-![车辆越线计数效果](assets/demo_preview.jpg)
+![车辆越线计数效果](demo_preview.jpg)
 
 ## 环境
 
