@@ -1,0 +1,46 @@
+{
+  "project": "YOLO Vehicle Crossing Counter",
+  "upstream": "https://github.com/ultralytics/ultralytics",
+  "created_at": "2026-12-14T16:18:18+08:00",
+  "source": ".work\\traffic.mp4",
+  "source_metadata": {
+    "fps": 30.0,
+    "frame_count": 1800,
+    "width": 1920,
+    "height": 1080,
+    "duration_sec": 60.0
+  },
+  "model": "yolo11n.pt",
+  "tracker": "botsort.yaml",
+  "line": {
+    "coordinates_normalized": [
+      0.05,
+      0.62,
+      0.95,
+      0.62
+    ],
+    "orientation": "horizontal"
+  },
+  "parameters": {
+    "confidence": 0.25,
+    "iou": 0.5,
+    "imgsz": 640,
+    "device": "cpu",
+    "max_frames": 300
+  },
+  "processed_frames": 300,
+  "elapsed_sec": 29.182,
+  "pipeline_fps": 10.28,
+  "mean_inference_ms": 38.502,
+  "detection_total": 5045,
+  "unique_vehicles_seen": 63,
+  "crossing_events": 9,
+  "direction_counts": {
+    "down": 9
+  },
+  "class_counts": {
+    "car": 9
+  },
+  "output_video": "demo\\vehicle_counting_demo.mp4",
+  "csv": "demo\\crossing_events.csv"
+}
